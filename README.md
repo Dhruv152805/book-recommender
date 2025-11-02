@@ -1,29 +1,50 @@
-Book Recommender System
+# 📚 Book Recommender System
 
-There are five components:
-* Text data cleaning (code in the notebook `data-exploration.ipynb`)
-* Semantic (vector) search and how to build a vector database (code in the notebook `vector-search.ipynb`). This allows users to find the most similar books to a natural language query (e.g., "a book about a person seeking revenge").
-* Doing text classification using zero-shot classification in LLMs (code in the notebook `text-classification.ipynb`). This allows us to classify the books as "fiction" or "non-fiction", creating a facet that users can filter the books on. 
-* Doing sentiment analysis using LLMs and extracting the emotions from text (code in the notebook `sentiment-analysis.ipynb`). This will allow users to sort books by their tone, such as how suspenseful, joyful or sad the books are.
-* Creating a web application using Gradio for users to get book recommendations (code in the file `gradio-dashboard.py`).
+A **Book Recommender System** powered by **semantic search**, **zero-shot classification**, and **sentiment analysis** using **LLMs (Large Language Models)**.  
+The system allows users to find books similar to a query, classify them as fiction or non-fiction, and even sort them by emotional tone — all through a **Gradio web app**.
 
-This project was initially created in Python 3.11. In order to run the project, the following dependencies are required:
-* [kagglehub](https://pypi.org/project/kagglehub/)
-* [pandas](https://pypi.org/project/pandas/)
-* [matplotlib](https://pypi.org/project/matplotlib/)
-* [seaborn](https://pypi.org/project/seaborn/)
-* [python-dotenv](https://pypi.org/project/python-dotenv/)
-* [langchain-community](https://pypi.org/project/langchain-community/)
-* [langchain-opencv](https://pypi.org/project/langchain-opencv/)
-* [langchain-chroma](https://pypi.org/project/langchain-chroma/)
-* [transformers](https://pypi.org/project/transformers/)
-* [gradio](https://pypi.org/project/gradio/)
-* [notebook](https://pypi.org/project/notebook/)
-* [ipywidgets](https://pypi.org/project/ipywidgets/)
+---
 
-A requirements.txt file containing all the project dependencies is provided as part of this repo.
+##  Project Components
 
-In order to create your vector database, you'll need to create a .env file in your root directory containing your OpenAI API key.
+### 1.  Text Data Cleaning
+- Implemented in **`data-exploration.ipynb`**
+- Cleans and prepares book text data for further processing.
 
-The data for this project can be downloaded from Kaggle. Instructions on how to do this are also in the repo.
+### 2.  Semantic (Vector) Search
+- Implemented in **`vector-search.ipynb`**
+- Uses embeddings to build a **vector database**.
+- Enables users to find similar books to natural language queries such as:
+  > “A book about a person seeking revenge.”
 
+### 3.  Zero-Shot Text Classification
+- Implemented in **`text-classification.ipynb`**
+- Uses **LLMs** for **zero-shot classification** to label books as:
+  - `Fiction`
+  - `Non-Fiction`
+- Helps users filter results based on category.
+
+### 4.  Sentiment Analysis & Emotion Extraction
+- Implemented in **`sentiment-analysis.ipynb`**
+- Extracts emotions and tones from text (e.g., joyful, suspenseful, sad).
+- Allows sorting books by **sentiment or emotional tone**.
+
+### 5.  Gradio Web Application
+- Implemented in **`gradio-dashboard.py`**
+- Provides an interactive interface for users to:
+  - Search for books
+  - Filter by type or sentiment
+  - Explore recommendations visually
+
+---
+
+##  Setup Instructions
+
+###  Python Version
+- Developed using **Python 3.11**
+
+###  Required Dependencies
+Install all dependencies using:
+
+```bash
+pip install -r requirements.txt
